@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wukongnotnull/manta/main/docs/schemas/extensions/manta-extension.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "dusk-theme",
+  "name": "Dusk Theme",
+  "version": "0.1.0",
+  "execution": "data",
+  "description": "Manta 示范深色主题扩展。",
+  "license": "MIT",
+  "engines": {
+    "manta": ">=0.3.15"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "dusk-dark",
+        "title": "Dusk Dark",
+        "path": "themes/dark.json"
+      }
+    ]
+  }
+}
