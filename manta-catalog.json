@@ -3,5 +3,45 @@
   "catalogVersion": 2,
   "name": "Manta Extensions",
   "owner": "wukongnotnull",
-  "extensions": []
+  "extensions": [
+    {
+      "id": "wukongnotnull.dusk-theme",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/wukongnotnull/manta-extensions.git",
+        "ref": "main",
+        "path": "extensions/dusk-theme"
+      },
+      "description": "Manta 示范深色主题扩展。",
+      "categories": ["themes"],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "dcfb3d16d37f7c5e4c149c4981b3fa8365c80840",
+          "contentHash": "d80844aed8e8e0f13e3ca3f6d8d0bc839ab0fed58d2eead59d85dc27d7d331c7",
+          "execution": "data",
+          "minimumManta": "0.3.15",
+          "name": "Dusk Theme",
+          "license": "MIT",
+          "updatedAt": "2026-12-30",
+          "themePreview": [
+            {
+              "label": "Dusk Dark",
+              "base": "dark",
+              "background": "#1b1430",
+              "foreground": "#e8e0ff",
+              "accent": "#b48cff",
+              "surface": "#241b40"
+            }
+          ],
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Dusk Dark"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
