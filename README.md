@@ -1,0 +1,15 @@
+# Manta Extensions
+
+Official extension catalog for [Manta](https://github.com/wukongnotnull/manta).
+
+## Structure
+
+- `orca-catalog.json`: Root catalog manifest (format v2) listing installable extensions and pinned releases.
+- `plugins/<extension-id>/`: Individual extension directories, each containing an `orca-plugin.json` manifest.
+
+## Adding or updating an extension
+
+1. Place the extension under `plugins/<extension-id>/` with a valid `orca-plugin.json`.
+2. Commit the extension changes to `main`.
+3. Generate the pinned release entry (with `commit` and `contentHash`) using `pnpm validate:plugin <path>` in the `manta` repo (or `orca plugin release-entry ./plugins/<extension-id>`).
+4. Add or prepend the release entry in `orca-catalog.json`, validate `orca-catalog.json`, commit, and push to `main`.
